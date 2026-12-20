@@ -1,6 +1,6 @@
 ## Hola 👋 soy José Alfredo Herrera Rodríguez,
 
-# ¡Hola! Soy Médico Veterinario, Epidemiólogo & Doctorando en Ingeniería 🐾🩺
+# ¡Hola! Soy Médico Veterinario, Epidemiólogo & Doctorando en Ingeniería y Ciencias con la Industria en la PUC 🐾🩺
 
 <p align="left">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Escudo_de_la_Pontificia_Universidad_Cat%C3%B3lica_de_Chile.svg/120px-Escudo_de_la_Pontificia_Universidad_Cat%C3%B3lica_de_Chile.svg.png" alt="Escudo PUC" height="75" align="left" style="margin-right: 15px;" />
